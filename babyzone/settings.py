@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-j+db3rtwq47h5f43*4mh6m0w=qg*lr71=b^6nv+f1^)*%cwf()
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['shudarshini.pythonanywhere.com', '127.0.0.1']
 
 
 # Application definition
@@ -134,3 +134,9 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 RAZORPAY_KEY_ID = "rzp_test_SVofyayLRKoQ3r"
 RAZORPAY_KEY_SECRET = "9O7mt0VUL7CIUts282gP8Gor"
+
+import os
+
+
+STATIC_URL = '/static/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
